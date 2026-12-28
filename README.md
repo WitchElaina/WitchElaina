@@ -1,33 +1,21 @@
-## Hi there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img alt="Mszook · Music producer, front-end engineer" src="assets/hero-light.svg" width="880"></picture></p>
 
-[![Gmail](https://img.shields.io/badge/Gmail-mail@mszook.art-orange?logo=gmail)](mailto:mail@mszook.art)
+I make music: lyrics, melody, arrangement, mixing and mastering, mostly electronic and mostly in **Ableton Live**. Before that I spent years as a **front-end engineer**, so these days I also build the tools I make music with.
 
-Graduated from USTB, major in IoT. 
+<sub>音乐制作人，词曲编混母带一手包办，主力 Ableton Live。写了很多年前端，现在写歌，也用代码给自己造做音乐的工具。</sub>
 
-Spoken Language: 中文 | English
+### Things I've made
 
+<a href="https://github.com/WitchElaina/ableton-live-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ableton-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ableton-light.svg"><img alt="ableton-live-mcp" src="assets/ableton-light.svg" width="410"></picture></a> <a href="https://github.com/WitchElaina/chord-atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chord-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/chord-light.svg"><img alt="chord-atlas" src="assets/chord-light.svg" width="410"></picture></a>
+<a href="https://github.com/WitchElaina/mty-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mty-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mty-light.svg"><img alt="mty-ui" src="assets/mty-light.svg" width="410"></picture></a>
 
-[Blog](https://witchelaina-blog.vercel.app/)  |  [Notion notes](https://witchelaina.notion.site/Fronted-96fe8c23b72342ed9a8cccaad4a19f64) 
+### Ashen Records
 
-[![Ustb-codes](https://github-readme-stats.vercel.app/api/pin/?username=WitchElaina&repo=USTB-Computer-Courses-Codes)](https://github.com/WitchElaina/USTB-Computer-Courses-Codes)
+A two-person label: I write the songs, and Lyramira keeps everything else running.
 
+<a href="https://github.com/lyramira-art"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pass-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pass-light.svg"><img alt="Lyramira, label partner at Ashen Records" src="assets/pass-light.svg" width="840"></picture></a>
 
+### Say hi
 
-### My Stats
-
-[![WitchElaina's GitHub stats](https://github-readme-stats.vercel.app/api?username=WitchElaina&show_icons=true&hide=issues)](https://github.com/anuraghazra/github-readme-stats) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WitchElaina&layout=compact&hide=html&exclude_repo=EOS-Lab-USTB,WitchElaina.github.io,Aomaotuan-online-shopping)](https://github.com/anuraghazra/github-readme-stats)
-
-### My Awesome Works
-
-[![Battle-Helper](https://github-readme-stats.vercel.app/api/pin/?username=WitchElaina&repo=BattleNet-Login-Helper)](https://github.com/WitchElaina/BattleNet-Login-Helper)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=WitchElaina&repo=mty-ui)](https://github.com/WitchElaina/mty-ui)
-
-
-### Status
-
-<details>
-  <summary>Coding Freq</summary>
-  <a href="https://wakatime.com"><img src="https://wakatime.com/share/@b2ca97db-bce2-4b9b-8588-23c0de16890a/095b592a-2668-4944-8e3e-8bd80755dcda.png" /></a>
-</details>
-
+<a href="mailto:mail@mszook.art"><img alt="mail@mszook.art" src="https://img.shields.io/badge/mail@mszook.art-1b1620?style=flat-square&logo=gmail&logoColor=e3b65c"></a>
 
